@@ -10,6 +10,8 @@ https://developer.apple.com/library/content/referencelibrary/GettingStarted/Deve
 
 ### Android
 Link to Android Camera API Example: https://inducesmile.com/android/android-camera2-api-example-tutorial/
+Link for creating an image classifier on Android using TensorFlow: https://medium.com/@daj/creating-an-image-classifier-on-android-using-tensorflow-part-1-513d9c10fa6a
+Link to Docker image for building TensorFlow Android demo app: https://medium.com/@daj/docker-image-for-building-tensorflow-android-demo-app-97c98ce37d9e
 
 ## Specification
 Image Data Field:
