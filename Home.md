@@ -2,6 +2,8 @@
 ## Introduction
 
 ## Instruction
+Always do `$ git pull origin master --rebase` just before you push to the origin
+
 ### IOS
 ### Android
 
