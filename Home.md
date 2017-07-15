@@ -2,6 +2,10 @@
 ## Introduction
 
 ## Instruction
+### IOS
+### Android
+
+## Specification
 Image Data Field:
 1. Unix Timestamp
 2. Device ID
