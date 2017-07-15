@@ -1,4 +1,4 @@
-Welcome to the naija_food wiki!
-# Introduction
+# Welcome to the naija_food wiki!
+## Introduction
 
-# Instructio
+## Instructio
