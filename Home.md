@@ -18,13 +18,13 @@ Link to Docker image for building TensorFlow Android demo app: https://medium.co
 ### Installing adb on macosx
 Option 1 - Using Homebrew
 This is the easiest way and will provide automatic updates.
-1. Install homebrew ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" 
-2. Install adb brew cask install android-platform-tools 
-3. Start using adb adb devices
+1. Install homebrew  `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" `
+2. Install adb ` brew cask install android-platform-tools `
+3. Start using adb  `adb devices`
 
 ### How to use adb
 1. https://www.howtogeek.com/125769/how-to-install-and-use-abd-the-android-debug-bridge-utility/
-2. adb install -r naija_food.apk
+2. `adb install -r naija_food.apk`
 
 
 
