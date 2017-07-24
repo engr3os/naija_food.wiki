@@ -22,7 +22,7 @@ This is the easiest way and will provide automatic updates.
 2. Install adb ` brew cask install android-platform-tools `
 3. Start using adb  `adb devices`
 
-### How to use adb
+### How to use adb to install .apk (android apps)
 1. https://www.howtogeek.com/125769/how-to-install-and-use-abd-the-android-debug-bridge-utility/
 2. `adb install -r naija_food.apk`
 
