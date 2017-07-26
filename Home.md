@@ -35,5 +35,5 @@ Image Data Field:
 3. Image tag
 4. Image (.jpg)
 
-## Joining git channel (link expires in 29days)
+## Joining slack channel (link expires in 29days)
 https://join.slack.com/t/engr3os/shared_invite/MjE4MDUzNjYzMDU5LTE1MDEwOTY3MjctZmJiNTVkZjkxYw
