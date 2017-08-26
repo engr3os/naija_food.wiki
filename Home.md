@@ -37,3 +37,6 @@ Image Data Field:
 
 ## Joining slack channel (link expires in 29days)
 https://join.slack.com/t/engr3os/shared_invite/MjE4MDUzNjYzMDU5LTE1MDEwOTY3MjctZmJiNTVkZjkxYw
+
+## Dataset
+Food-101 dataset http://www.vision.ee.ethz.ch/datasets_extra/food-101/
