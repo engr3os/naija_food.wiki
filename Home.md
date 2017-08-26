@@ -40,4 +40,5 @@ https://join.slack.com/t/engr3os/shared_invite/MjE4MDUzNjYzMDU5LTE1MDEwOTY3MjctZ
 
 ## Dataset
 Food-101 dataset http://www.vision.ee.ethz.ch/datasets_extra/food-101/
+
 Link to MIT demo Recipe1M dataset (needs registration): http://im2recipe.csail.mit.edu/dataset/login/ 
